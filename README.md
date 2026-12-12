@@ -49,13 +49,15 @@ anything that expects plain text.
 
 ## Standalone Windows app (no Python needed)
 
-The easiest way to share the tool is the single-file build:
+The easiest way to share the tool is the single-file build, published on the
+[Releases page](https://github.com/Alialaa122/youtube-transcript-extractor/releases/latest):
 
 ```text
-dist/YouTube Transcript Extractor.exe
+YouTube Transcript Extractor.exe
 ```
 
-Give that file to someone and they can double-click it. It contains Python,
+Download that one file, or build it yourself (see [Development](#development)).
+Give it to someone and they can double-click it. It contains Python,
 Tkinter, and every dependency — no installation and no terminal. The app saves
 transcripts into a `transcripts` folder next to the executable, and the output
 is identical to the command-line version.
@@ -309,9 +311,10 @@ build_exe.sh           macOS/Linux standalone build
 requirements-build.txt build-only packages (PyInstaller)
 ```
 
-To publish the project, create a new repository in this folder. The included
+The repository lives at
+https://github.com/Alialaa122/youtube-transcript-extractor. The included
 `.gitignore` keeps `.venv/`, generated transcripts, caches, and local comparison
-material out of the repository.
+material out of version control.
 
 ## Contributing
 
