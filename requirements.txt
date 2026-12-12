@@ -1,0 +1,6 @@
+# Core extractor (CLI)
+youtube-transcript-api>=1.2,<2
+
+# Desktop app
+customtkinter>=5.2,<6
+pillow>=10
