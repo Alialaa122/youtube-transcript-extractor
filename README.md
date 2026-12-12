@@ -57,7 +57,8 @@ YouTube Transcript Extractor.exe
 ```
 
 Download that one file, or build it yourself (see [Development](#development)).
-Give it to someone and they can double-click it. It contains Python,
+GitHub lists the asset as `YouTube.Transcript.Extractor.exe` because it replaces
+spaces with dots. Give it to someone and they can double-click it. It contains Python,
 Tkinter, and every dependency — no installation and no terminal. The app saves
 transcripts into a `transcripts` folder next to the executable, and the output
 is identical to the command-line version.
