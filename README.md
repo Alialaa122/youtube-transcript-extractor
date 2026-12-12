@@ -62,12 +62,13 @@ is identical to the command-line version.
 
 The build is about **15 MB**. It is not code-signed, so Windows SmartScreen may
 show an "Unknown publisher" warning on first launch; choose **More info → Run
-anyway**. If you publish the project, attach the `.exe` to a GitHub Release
-rather than committing it to the repository.
+anyway**. The `.exe` is attached to the
+[Releases page](https://github.com/Alialaa122/youtube-transcript-extractor/releases)
+rather than committed to the repository.
 
 ## Install from source
 
-Download or clone this folder, then open a terminal in it.
+Clone the repository, then open a terminal in the project folder.
 
 ### Windows
 
